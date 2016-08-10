@@ -1,4 +1,5 @@
-TIC - Qualified intermediary New York Will Complete Required Legal Formalities With Regard to 1031 Exchange
+# TIC - Qualified intermediary New York Will Complete Required Legal Formalities With Regard to 1031 Exchange
+
 
 
 TIC: Qualified Intermediaries are normally alluded to as 1031 Exchange Accommodators by anybody occupied with land business and some even call them the 1031 Exchange Facilitator whose primary capacities are to finished the required authoritative records so that every relevant law and in addition directions and even decisions are consented to. 
@@ -14,9 +15,11 @@ Since any 1031 trade is certain to be a muddled procedure it is dependably a sma
 On the off chance that you require help in finding appropriate TIC: Qualified Intermediaries, you could simply look at 1031 Exchange Place where a complete database identified with the names and addresses of various TIC: Qualified Intermediaries from all parts of the United States is kept up. When you have chosen some planned TIC: Qualified Intermediaries, you will then need to take a gander at their notoriety, how well they bond with you, and how focused their charge calendar is as well as how their money related qualities may be.
 
 About the author:-
+
 [Qualified intermediary New York](http://1031trx.com/1031-information/) - 1031trx is a professional Qualified Intermediary, owned and operated by a licensed New York State attorney.
 
 Contact Details
+
 38-12 11th Street 
 Long Island City, NY 11101
 917-946-1031
